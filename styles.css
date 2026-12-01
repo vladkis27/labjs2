@@ -1,0 +1,34 @@
+body {
+    margin: 0;
+    padding:20px;
+    background-color: #7f9989;
+}
+
+main {
+    max-width: 600px;
+    margin: auto;
+}
+
+h1, h2 {
+    font-size:30px;
+    background-color: #fafafa;
+}
+
+#search-form {
+    display:flex;
+    gap: 10px;
+}
+
+#results, #saved {
+    border: 1px solid black;
+    background-color: #fafafa;
+    padding: 10px 12px;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+
+button {
+    padding: 7px 14px;
+    font-size: 14px;
+    background-color: aqua;
+}
